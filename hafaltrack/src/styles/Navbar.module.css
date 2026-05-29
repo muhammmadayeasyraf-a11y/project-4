@@ -1,0 +1,140 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(20px);
+  background: rgba(6, 18, 12, 0.75);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1rem 1.5rem;
+  margin: 0 auto;
+  width: min(1200px, calc(100% - 2rem));
+  border-radius: 24px;
+  box-shadow: 0 20px 90px rgba(0, 0, 0, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brandBar {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.brandBadge {
+  font-weight: 800;
+  color: #e9f8ee;
+  letter-spacing: 0.08em;
+}
+
+.menu {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.menu a {
+  color: #cceade;
+  font-weight: 500;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.menu a:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.modeButton,
+.menuButton {
+  width: 3rem;
+  height: 3rem;
+  border: none;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e4f8eb;
+  box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.06);
+}
+
+.menuButton {
+  display: none;
+}
+
+.menuOverlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 50;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.24s ease;
+}
+
+.mobileMenu {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  width: min(280px, 90vw);
+  padding: 1.5rem 1.3rem;
+  border-radius: 28px;
+  background: rgba(7, 18, 15, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.35);
+  display: grid;
+  gap: 1rem;
+  opacity: 0;
+  transform: translateY(-12px);
+  pointer-events: none;
+  transition: opacity 0.24s ease, transform 0.24s ease;
+  z-index: 60;
+}
+
+.mobileMenu a {
+  color: #d5f8d3;
+  font-weight: 600;
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.mobileMenu a:hover {
+  background: rgba(80, 183, 105, 0.22);
+  transform: translateX(4px);
+}
+
+.menuOverlay.open {
+  display: block;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobileMenu.open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+@media (max-width: 840px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .menuButton {
+    display: grid;
+  }
+}

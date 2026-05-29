@@ -1,0 +1,386 @@
+.homeSection {
+  padding: 2rem 0 0;
+}
+
+.heroPanel {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2rem;
+  align-items: stretch;
+  margin-bottom: 2.5rem;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.pill {
+  display: inline-flex;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(98, 203, 145, 0.16);
+  color: #b8f5cd;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+}
+
+.heroContent h1 {
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  line-height: 1.05;
+  margin: 0;
+  letter-spacing: -0.05em;
+}
+
+.heroContent p {
+  max-width: 640px;
+  color: #d8f8e4;
+}
+
+.heroOptions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.kpiCard {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  padding: 1.3rem 1.4rem;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 16px 60px rgba(0, 0, 0, 0.18);
+}
+
+.kpiCard p {
+  margin: 0;
+  color: #b4f3c9;
+  font-size: 0.95rem;
+}
+
+.kpiCard strong {
+  display: block;
+  margin-top: 0.65rem;
+  font-size: 2rem;
+  color: #f5fff7;
+}
+
+.heroVisual {
+  display: grid;
+  place-items: center;
+}
+
+.glassPanel {
+  width: 100%;
+  min-height: 320px;
+  padding: 2rem;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.panelTitle {
+  margin: 0;
+  color: #a4f6c4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.targetValue {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1;
+  margin: 0;
+}
+
+.panelMeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #d4f8df;
+  font-weight: 500;
+}
+
+.homeGrid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 1.5rem;
+}
+
+.formCard,
+.summaryCard,
+.dashboardCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 32px;
+  padding: 1.8rem;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 22px 80px rgba(0, 0, 0, 0.2);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.cardLabel,
+.sectionLabel,
+.smallLabel {
+  color: #85e5aa;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 0.25rem;
+}
+
+.cardIcon {
+  width: 3rem;
+  height: 3rem;
+  color: #82e5a5;
+}
+
+.entryForm {
+  display: grid;
+  gap: 1rem;
+}
+
+.entryForm label {
+  display: grid;
+  gap: 0.5rem;
+  color: #c7f9d7;
+}
+
+.entryForm input {
+  border-radius: 18px;
+  padding: 1rem 1.2rem;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.entryForm input:focus {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(98, 203, 145, 0.55);
+}
+
+.buttonPrimary {
+  border: none;
+  color: #07120f;
+  background: linear-gradient(135deg, #77dca7, #24a66b);
+  border-radius: 18px;
+  padding: 1rem 1.15rem;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buttonPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px rgba(43, 184, 112, 0.28);
+}
+
+.progressBlock {
+  margin-top: 1.8rem;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #b4f7d5;
+  margin-bottom: 0.75rem;
+}
+
+.progressBar {
+  width: 100%;
+  height: 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #76dca3, #15a66e);
+}
+
+.statCards {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.summaryCard {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.summaryCard p {
+  margin: 0;
+  color: #b9f5d3;
+}
+
+.summaryCard div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.summaryCard strong {
+  font-size: 2rem;
+}
+
+.summaryCard span {
+  color: #cbeed0;
+}
+
+.targetInput label {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.targetInput input {
+  width: 100%;
+}
+
+.historyPanel {
+  margin-top: 2.5rem;
+}
+
+.historyHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.historyHeader h2 {
+  margin: 0;
+}
+
+.historyList {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.historyItem {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.historyItem h4 {
+  margin: 0 0 0.25rem;
+}
+
+.historyItem p,
+.historyItem span {
+  color: #d8f8e4;
+  font-size: 0.95rem;
+}
+
+.emptyState {
+  display: grid;
+  place-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px dashed rgba(255, 255, 255, 0.18);
+  color: #c9f8d6;
+}
+
+.emptyCircle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(121, 204, 148, 0.22);
+}
+
+.dashboardCard {
+  margin-top: 1.5rem;
+}
+
+.dashboardHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.dashboardHeader h3 {
+  margin: 0.25rem 0 0;
+}
+
+.calendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.calendarDay {
+  padding: 1rem 0;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  text-align: center;
+  color: #b8fbe2;
+}
+
+.calendarActive {
+  background: linear-gradient(180deg, rgba(75, 194, 111, 0.22), rgba(12, 82, 53, 0.34));
+  color: #ecfff5;
+  box-shadow: 0 10px 30px rgba(29, 119, 68, 0.18);
+}
+
+.dashboardFooter {
+  margin-top: 1rem;
+  color: #c7f8d3;
+}
+
+@media (max-width: 1080px) {
+  .heroPanel,
+  .homeGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroVisual {
+    order: -1;
+  }
+}
+
+@media (max-width: 720px) {
+  .heroContent h1 {
+    font-size: 2.4rem;
+  }
+
+  .calendarGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .calendarGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kpiCard,
+  .glassPanel,
+  .formCard,
+  .summaryCard,
+  .dashboardCard {
+    border-radius: 24px;
+  }
+}
